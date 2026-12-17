@@ -18,7 +18,7 @@ h1,h2,h3,h4{font-weight:500}
 .wrap>main,.wrap>article{flex:1}
 
 /* Header and footer */
-.site-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;min-height:72px;border-bottom:1px solid var(--line)}
+.site-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;min-height:72px;padding:12px 0;border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:500}
 .brand img{width:32px;height:32px;border-radius:50%;object-fit:cover}
 .site-header nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px}
