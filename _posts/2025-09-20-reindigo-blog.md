@@ -15,14 +15,8 @@ author: kavishhukmani
 externalLink: false
 mathjax: true
 plotting: true
+source: https://github.com/DoubleGremlin181/ReIndigo
 ---
-
-
-# ReIndigo
-
-**Continuing the legacy of Indigo**
-
-[View source code on GitHub](https://github.com/DoubleGremlin181/ReIndigo)
 
 ReIndigo is a continuation of the [Indigo](https://github.com/sergiokopplin/indigo) Jekyll theme, which I’ve been using as my website theme for over 6 years. While Indigo still works great, over time I've added some features that improved usability and fit my needs better — and that’s how ReIndigo was born.
 

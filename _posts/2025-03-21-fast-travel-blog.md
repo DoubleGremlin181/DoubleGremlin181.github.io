@@ -13,14 +13,10 @@ description: "Supercharge your search bar"
 category: project
 author: kavishhukmani
 externalLink: false
+source: https://github.com/DoubleGremlin181/fast-travel
 ---
-[View source code on GitHub](https://github.com/DoubleGremlin181/fast-travel)
 
 **[Try it out](https://fast-travel.kavi.sh/)**
-
-# Fast Travel
-
-**Supercharge your search bar**
 
 Fast Travel is a Bunnylol-inspired, configurable, command-based search engine replacement that you can easily host on GitHub Pages. It streamlines your searches and navigates the web quickly with a lightweight, static engine designed for speed and simplicity.
 

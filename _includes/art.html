@@ -1,0 +1,1 @@
+{% assign art_caption = site.data.art[include.slug] %}{% if art_caption %}<div class="art">{% include art/{{ include.slug }}.svg %}<span>{{ art_caption }}</span></div>{% endif %}

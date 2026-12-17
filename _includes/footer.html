@@ -1,20 +1,4 @@
-<footer class="footer-main">
-    {{ site.title }} © {{ site.time | date: '%Y' }}
-
-    <a
-        class="link"
-        href="{{ site.url }}/feed.xml"
-        target="_blank"
-        alt="anchor link to rss feed"
-        aria-label="anchor link to rss feed"
-    >
-        <i class="fa-solid fa-rss"></i>
-    </a>
-
-    <p class="extra">
-        <a class="link" href="https://github.com/DoubleGremlin181/ReIndigo"
-            >ReIndigo theme</a
-        >
-        by me
-    </p>
+<footer class="site-footer">
+    <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>
+    <a href="{{ site.url }}/feed.xml">{% include icon.html name="rss" px=14 %}RSS</a>
 </footer>

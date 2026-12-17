@@ -1,0 +1,4 @@
+{% if site.blog %}<a class="nav-link" href="{{ site.url }}/blog"{% if include.section == "/blog" %} aria-current="page"{% endif %}>Blog</a>{% endif %}
+{% if site.projects %}<a class="nav-link" href="{{ site.url }}/projects"{% if include.section == "/projects" %} aria-current="page"{% endif %}>Projects</a>{% endif %}
+{% if site.about %}<a class="nav-link" href="{{ site.url }}/about"{% if include.section == "/about" %} aria-current="page"{% endif %}>About</a>{% endif %}
+{% if site.resume %}<a class="nav-link" href="{% if site.resume-external %}{{ site.resume-url }}{% else %}{{ site.url }}/{{ site.resume-url }}{% endif %}">Résumé{% include icon.html name="external" px=14 %}</a>{% endif %}

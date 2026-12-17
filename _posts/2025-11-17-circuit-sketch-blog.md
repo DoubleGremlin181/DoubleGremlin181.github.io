@@ -16,11 +16,8 @@ author: kavishhukmani
 externalLink: false
 mathjax: false
 plotting: false
+source: https://github.com/DoubleGremlin181/circuit-sketch
 ---
-
-[View source code on GitHub](https://github.com/DoubleGremlin181/circuit-sketch)
-
-# Circuit Sketch
 
 Draw shapes and match them against real Formula 1 circuit layouts using shape recognition algorithms.
 

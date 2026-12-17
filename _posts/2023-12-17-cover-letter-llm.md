@@ -13,8 +13,8 @@ description: "Generate customized cover letters using your resume and job listin
 category: project
 author: kavishhukmani
 externalLink: false
+source: https://github.com/DoubleGremlin181/cover-letter-llm
 ---
-[View source code on GitHub](https://github.com/DoubleGremlin181/cover-letter-llm)
 
 ## Introduction
 
@@ -67,7 +67,6 @@ poetry install
 echo "OPENAI_API_KEY=<your-openai-api-key>" >> .env
 ```
 
-
 ### Run the Application
 
 ```bash
@@ -104,7 +103,6 @@ Sincerely, Terrence Coleman
 
 #### Modern Cover Letter
 Hi, I'm Terrence Coleman, an analytically minded self-starter with a decade of experience collaborating with cross-functional teams to ensure data accuracy and integrity. I have a strong background in data analysis, statistical expertise, and data visualization using tools like Python and SQL. I have successfully led teams and implemented predictive modeling to drive business efficiency and strategic goals. I am excited about the opportunity to join AppLovin as a Data Scientist and apply my skills to analyze large datasets, uncover insights, and provide valuable recommendations to drive the advertising technology forward. With my strong analytical and problem-solving abilities, attention to detail, and effective communication skills, I am confident that I would be a great fit for this role. I look forward to the opportunity to contribute to AppLovin's success. Thank you for considering my application.
-
 
 ### Example 2
 Resume: [Resume](https://github.com/DoubleGremlin181/cover-letter-llm/tree/master/assets/senior-data-scientist-resume-example.pdf)  
