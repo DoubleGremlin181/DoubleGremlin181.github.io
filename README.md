@@ -17,3 +17,11 @@ bundle exec jekyll serve --baseurl ""
 ```
 
 `--baseurl ""` stops `jekyll-github-metadata` from guessing a project-page base URL when it has no GitHub API token. Google Analytics loads only in production builds.
+
+## Profile photo
+
+Pages show `site.picture` (`assets/images/profile-240.jpg`), a 240px copy of `assets/images/profile.png`. After changing the photo, regenerate the copy:
+
+```sh
+sips -s format jpeg -s formatOptions 82 -Z 240 assets/images/profile.png --out assets/images/profile-240.jpg
+```

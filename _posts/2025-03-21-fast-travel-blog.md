@@ -13,7 +13,9 @@ description: "Supercharge your search bar"
 category: project
 author: kavishhukmani
 externalLink: false
-source: https://github.com/DoubleGremlin181/fast-travel
+links:
+  - label: Source
+    url: https://github.com/DoubleGremlin181/fast-travel
 ---
 
 **[Try it out](https://fast-travel.kavi.sh/)**

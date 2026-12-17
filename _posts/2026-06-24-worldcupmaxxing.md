@@ -1,5 +1,5 @@
 ---
-title: "Worldcupmaxxing ⚽️"
+title: "Worldcupmaxxing"
 layout: post
 date: 2026-06-24 12:00
 tag:

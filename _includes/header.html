@@ -1,6 +1,6 @@
 {% if page.layout == "post" %}{% if page.category == "project" %}{% assign section = "/projects" %}{% else %}{% assign section = "/blog" %}{% endif %}{% else %}{% assign section = page.url | remove: "/" | prepend: "/" %}{% endif %}
 <header class="site-header">
-    <a class="brand" href="{{ site.url }}/"><img src="{{ site.url }}/assets/images/profile-240.jpg" alt="" width="32" height="32">{{ site.title }}</a>
+    <a class="brand" href="{{ site.url }}/"><img src="{{ site.url }}/{{ site.picture }}" alt="" width="32" height="32">{{ site.title }}</a>
     <nav aria-label="Main">
         {% include nav-links.html section=section %}
         {% include theme-toggle.html %}

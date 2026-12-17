@@ -2,10 +2,7 @@
 title: About
 layout: page
 ---
-<div class="about-head">
-    <img class="avatar" src="{{ site.url }}/assets/images/profile-240.jpg" alt="{{ site.title }}" width="120" height="120">
-    <h1>About</h1>
-</div>
+<h1 class="page-title">About</h1>
 
 <div class="prose about" markdown="1">
 

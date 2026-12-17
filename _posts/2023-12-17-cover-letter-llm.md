@@ -13,7 +13,9 @@ description: "Generate customized cover letters using your resume and job listin
 category: project
 author: kavishhukmani
 externalLink: false
-source: https://github.com/DoubleGremlin181/cover-letter-llm
+links:
+  - label: Source
+    url: https://github.com/DoubleGremlin181/cover-letter-llm
 ---
 
 ## Introduction
