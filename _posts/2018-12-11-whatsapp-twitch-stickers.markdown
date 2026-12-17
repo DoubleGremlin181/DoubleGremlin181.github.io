@@ -15,6 +15,9 @@ category: project
 author: kavishhukmani
 externalLink: false
 links:
+  - label: F-Droid
+    url: https://f-droid.org/packages/me.kavishhukmani.watwitchstickers
+    archived: true
   - label: Download APK
     url: https://github.com/DoubleGremlin181/WhatsApp-Twitch-Stickers/releases/download/10.0.0/app-debug.apk
   - label: Source

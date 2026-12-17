@@ -14,7 +14,7 @@ links:
   - label: Follow on GitHub
     url: https://github.com/DoubleGremlin181
   - label: Tweet @2gremlin181
-    url: https://x.com/intent/tweet?screen_name=2gremlin181
+    url: https://twitter.com/intent/tweet?screen_name=2gremlin181&ref_src=twsrc%5Etfw
 ---
 
 <span class="evidence">This blog was initially written as part of my coursework for BAX 462 - Practicum Elaboration at UC Davis.</span>
@@ -62,4 +62,4 @@ When faced with a roadblock that required the client’s assistance, reaching ou
 ---
 
 ## Branding is part of client engagement. It is a sales job.
-Client engagement is everywhere; in the case of the practicum, the goal was to extract more in the form of learning, and in the real world, it can ensure buy-in from your client and create customer loyalty. In this case, you, the reader, is engaging with my blog, and I want to ensure that my personal brand makes a good impression that makes you want to come back and interact more with my content. If it did, [follow me on GitHub](https://github.com/DoubleGremlin181) or [Tweet at me](https://x.com/intent/tweet?screen_name=2gremlin181) with your thoughts.
+Client engagement is everywhere; in the case of the practicum, the goal was to extract more in the form of learning, and in the real world, it can ensure buy-in from your client and create customer loyalty. In this case, you, the reader, is engaging with my blog, and I want to ensure that my personal brand makes a good impression that makes you want to come back and interact more with my content. If it did, [follow me on GitHub](https://github.com/DoubleGremlin181) or [Tweet at me](https://twitter.com/intent/tweet?screen_name=2gremlin181&ref_src=twsrc%5Etfw) with your thoughts.

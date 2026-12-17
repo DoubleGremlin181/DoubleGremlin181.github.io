@@ -116,7 +116,7 @@ Hi, I'm Terrence Coleman, an analytically minded self-starter with a decade of e
 
 ### Example 2
 Resume: [Resume](https://github.com/DoubleGremlin181/cover-letter-llm/tree/master/assets/senior-data-scientist-resume-example.pdf)  
-Job Listing: [Job Listing](https://jobs.lever.co/Grid/6d7c0bcb-61ff-415f-9aa0-c6750b66754f)
+Job Listing: [Job Listing](https://jobs.lever.co/Grid/6d7c0bcb-61ff-415f-9aa0-c6750b66754f){: .archived}
 
 <details markdown="1">
 <summary>Classic Cover Letter</summary>

@@ -17,7 +17,7 @@ links:
   - label: Star the repo
     url: https://github.com/DoubleGremlin181/DoubleGremlin181
   - label: Tweet @2gremlin181
-    url: https://x.com/intent/tweet?screen_name=2gremlin181
+    url: https://twitter.com/intent/tweet?screen_name=2gremlin181&ref_src=twsrc%5Etfw
 ---
 
 This is a **NO BS** tutorial on how to create interactive READMEs for your GitHub Profile.
@@ -36,7 +36,7 @@ I implemented an interactive game of Tic-Tac-Toe on my [profile](https://github.
 1. Create a new GitHub repo with the same name as your username.
    `https://github.com/username/username`
 
-2. Create an account on [Link Click Counter](https://web.archive.org/web/20200808084727/http://linkclickcounter.com/) using a (temporary) email ID. This is a free service which will track any clicks on the URLs in realtime. Create as many links as needed.
+2. Create an account on [Link Click Counter](https://www.linkclickcounter.com/){: .archived} using a (temporary) email ID. This is a free service which will track any clicks on the URLs in realtime. Create as many links as needed.
 
 3. Create a new file in the language of your choice and scrape the results from `https://www.linkclickcounter.com/userAccount.php`. Store the values in a JSON file. The number of new clicks between two runs of the program is the difference between the old and new values. Don't forget to store your email ID and password as environment variables.
 

@@ -15,7 +15,7 @@ author: kavishhukmani
 externalLink: false
 links:
   - label: Add to Discord
-    url: https://discord.com/api/oauth2/authorize?client_id=415910732908068874&permissions=0&scope=bot
+    url: https://discordapp.com/api/oauth2/authorize?client_id=415910732908068874&permissions=0&scope=bot
   - label: Source
     url: https://github.com/DoubleGremlin181/Sentiment-Bot
 ---

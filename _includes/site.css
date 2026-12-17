@@ -100,9 +100,12 @@ div.page-title a:hover{color:var(--tx)}
 .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .btn,.prose .btn{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--tx);font-size:14px;line-height:20px;font-weight:500;text-decoration:none;transition:background-color .15s}
 .btn:hover,.prose .btn:hover{background:var(--raised);color:var(--tx)}
-.btn:first-child,.prose .btn:first-child{background:var(--btn);color:var(--btntx);border-color:transparent}
-.btn:first-child:hover,.prose .btn:first-child:hover{background:var(--btn);color:var(--btntx);opacity:.88}
 .btn .icon{opacity:.7}
+.archived{position:relative}
+.btn.archived,.prose .btn.archived{border-style:dashed;border-color:var(--mut);color:var(--tx2)}
+.prose a.archived{text-decoration-style:dashed}
+.archived::after{content:"Archived";position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);padding:2px 8px;border-radius:6px;background:var(--tx);color:var(--bg);font:500 12px/18px "Geist Mono",ui-monospace,monospace;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .15s}
+.archived:hover::after,.archived:focus-visible::after{opacity:1}
 .post>.art{margin:32px 0 40px;padding-bottom:32px}
 .post>.art span{left:16px;font-size:12px}
 .pager{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 24px;margin-top:56px;border-top:1px solid var(--line)}

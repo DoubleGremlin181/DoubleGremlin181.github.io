@@ -57,13 +57,13 @@ There are two aspects to a model’s runtime- training time and execution/predic
 
 An ML project does not end with computing the F1-Score on the test set. Deployment is a vital part of the analytics life cycle, without which nobody would be able to use the incredibly beneficial models you built. During my practicum, I deployed the models my team built on Azure and exposed them through a REST API to run nightly batch processes. While this is not very complicated, it is important to know the pros and cons of different kinds of deployments to ensure that the model is being run without any hiccups or manual intervention.
 
-**BATPE:** There are some high-quality online resources, such as [this blog by StackOverflow](https://stackoverflow.blog/2020/10/12/how-to-put-machine-learning-models-into-production/) and [this course by DeepLearning.AI](https://web.archive.org/web/20230130060208/https://www.coursera.org/learn/deploying-machine-learning-models-in-production) which provide an in-depth look into deployments and the world of MLOps.
+**BATPE:** There are some high-quality online resources, such as [this blog by StackOverflow](https://stackoverflow.blog/2020/10/12/how-to-put-machine-learning-models-into-production/) and [this course by DeepLearning.AI](https://www.coursera.org/learn/deploying-machine-learning-models-in-production){: .archived} which provide an in-depth look into deployments and the world of MLOps.
 
 ## 6. Performance tracking
 
 Deployment is also not the end of an ML project. It is critical to monitor the model inputs and KPIs for drift to detect any external changes affecting the model’s performance. This ensures that the model has not worsened over time, causing it to provide negative business value.
 
-**BATPE:** Neptune.ai has a beautiful [guide](https://web.archive.org/web/20221228213243/https://neptune.ai/blog/how-to-monitor-your-models-in-production-guide) that dives deep into monitoring models in production.
+**BATPE:** Neptune.ai has a beautiful [guide](https://neptune.ai/blog/how-to-monitor-your-models-in-production-guide){: .archived} that dives deep into monitoring models in production.
 
 ## Bonus: Timelining
 
@@ -75,4 +75,4 @@ Creating a timeline for any sort of work is hard. Even experienced professionals
 
 Is there any aspect that you think that I should have mentioned? Or a BATPE that you recommend? Feel free to tweet at me using the button below.
 
-<a class="btn" href="https://x.com/intent/tweet?screen_name=2gremlin181" target="_blank" rel="noopener">Tweet @2gremlin181{% include icon.html name="external" px=14 %}</a>
+<a class="btn" href="https://twitter.com/intent/tweet?screen_name=2gremlin181&ref_src=twsrc%5Etfw" target="_blank" rel="noopener">Tweet @2gremlin181{% include icon.html name="external" px=14 %}</a>

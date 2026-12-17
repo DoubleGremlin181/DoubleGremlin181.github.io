@@ -25,3 +25,18 @@ Pages show `site.picture` (`assets/images/profile-240.jpg`), a 240px copy of `as
 ```sh
 sips -s format jpeg -s formatOptions 82 -Z 240 assets/images/profile.png --out assets/images/profile-240.jpg
 ```
+
+## Post buttons and archived links
+
+A post can list buttons under its title in front matter. Mark a link whose target no longer exists as archived: it keeps its original URL and shows a dashed border with an "Archived" tooltip.
+
+```yaml
+links:
+  - label: Source
+    url: https://github.com/DoubleGremlin181/example
+  - label: Live demo
+    url: https://example.com/
+    archived: true
+```
+
+For a link in the post body, add the class with kramdown: `[text](https://example.com/){: .archived}`.

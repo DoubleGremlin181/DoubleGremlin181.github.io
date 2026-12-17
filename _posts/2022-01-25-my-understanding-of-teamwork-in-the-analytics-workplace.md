@@ -21,7 +21,7 @@ externalLink: false
 Photo by Nick Fewings on Unsplash
 {: .caption}
 
-I’m sure that everyone agrees with the statement that teamwork is, at least to some degree, imperative to success. You can find journal papers and excerpts from books studying the impact of teamwork from the early 1900s to ones published just [yesterday](https://scholar.google.com/scholar?q=teamwork&scisbd=1). The definition and requirement of teamwork is essentially the same whether you were a [farmer and his agent in 1918](https://web.archive.org/web/20210613093802/https://naldc.nal.usda.gov/download/IND43843093/PDF), a [player in a professional sports team](https://www.tandfonline.com/doi/abs/10.1080/1750984X.2014.932423) fighting for the world championship, or a part of a [contemporary firm and are working remotely due to the ongoing pandemic](http://dx.doi.org/10.1136/bmjqs-2020-011447).
+I’m sure that everyone agrees with the statement that teamwork is, at least to some degree, imperative to success. You can find journal papers and excerpts from books studying the impact of teamwork from the early 1900s to ones published just [yesterday](https://scholar.google.com/scholar?q=teamwork&scisbd=1). The definition and requirement of teamwork is essentially the same whether you were a [farmer and his agent in 1918](https://naldc.nal.usda.gov/download/IND43843093/PDF){: .archived}, a [player in a professional sports team](https://www.tandfonline.com/doi/abs/10.1080/1750984X.2014.932423) fighting for the world championship, or a part of a [contemporary firm and are working remotely due to the ongoing pandemic](http://dx.doi.org/10.1136/bmjqs-2020-011447).
 
 ---
 
