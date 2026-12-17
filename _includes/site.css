@@ -71,7 +71,7 @@ div.page-title a:hover{color:var(--tx)}
 .chip span{font:12px "Geist Mono",ui-monospace,monospace;color:var(--mut)}
 
 /* Header illustrations */
-.art{position:relative;border-radius:8px;overflow:hidden;background:var(--raised);padding-bottom:28px}
+.art{position:relative;border-radius:8px;overflow:hidden;background:var(--raised);padding:14px 0}
 .art svg{display:block;width:100%;height:auto}
 .art .m{fill:var(--tx2)}
 .art .a{fill:var(--acc)}
@@ -106,7 +106,7 @@ div.page-title a:hover{color:var(--tx)}
 .prose a.archived{text-decoration-style:dashed}
 .archived::after{content:"Archived";position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);padding:2px 8px;border-radius:6px;background:var(--tx);color:var(--bg);font:500 12px/18px "Geist Mono",ui-monospace,monospace;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .15s}
 .archived:hover::after,.archived:focus-visible::after{opacity:1}
-.post>.art{margin:32px 0 40px;padding-bottom:32px}
+.post>.art{margin:32px 0 40px;padding:16px 0}
 .post>.art span{left:16px;font-size:12px}
 .pager{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 24px;margin-top:56px;border-top:1px solid var(--line)}
 .pager a{display:flex;flex-direction:column;gap:4px;padding:16px 0;font-size:16px;line-height:24px}
@@ -161,7 +161,7 @@ div.page-title a:hover{color:var(--tx)}
 
 /* 404 */
 .lost{max-width:720px;margin:0 auto}
-.lost .art{padding-bottom:32px}
+.lost .art{padding:16px 0}
 .lost .art span{left:16px;font-size:12px}
 .lost h1{margin:40px 0 16px;font-size:clamp(28px,4vw,36px);line-height:1.2;letter-spacing:-.01em}
 .lost h1 a:hover{color:var(--acc)}
