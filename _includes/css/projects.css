@@ -1,0 +1,7 @@
+/* Emote chips (WhatsApp Twitch Stickers): image + name, wrapped in a row. */
+.prose .emotes{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.prose .emotes li{display:inline-flex;align-items:center;gap:8px;margin:0;padding:4px 12px 4px 4px;border:1px solid var(--line);border-radius:8px;font-size:15px;line-height:20px;color:var(--tx)}
+.prose .emotes img{display:block;width:28px;height:28px;margin:0;border-radius:4px}
+
+/* Transparent charts with black axis text: give them a light card in dark mode so labels stay readable. */
+[data-theme=dark] .prose img.on-light{background:#fff;padding:12px}

@@ -14,11 +14,11 @@ description: "An analysis of Tweets regarding the 2022 Russian invasion of Ukrai
 category: project
 author: kavishhukmani
 externalLink: false
+links:
+  - label: Source
+    url: https://github.com/DoubleGremlin181/Analyzing-Tweets-2022-Russian-Invasion-of-Ukraine
 ---
-
 <span class="evidence">This analysis was a part of my BAX-452 Machine Learning course final project at UC Davis.</span>
-
-You can find the GitHub repo [here](https://github.com/DoubleGremlin181/Analyzing-Tweets-2022-Russian-Invasion-of-Ukraine).
 
 ## Data Characteristics
 
@@ -82,16 +82,13 @@ As can see from the results, we were able to successfully model the sentiment be
 
 To link the online sentiment with real-world events, we merged the average values for daily sentiment with the count of each event type from the ACLED dataset.
 
-![Correlation graph](/assets/images/posts/analyzing-tweets-2022-russian-invasion-of-ukraine/image2.png)
+![Correlation graph](/assets/images/posts/analyzing-tweets-2022-russian-invasion-of-ukraine/image2.png){: .on-light}
 
 From the graph we can infer that the sentiment is fairly stable, however, there is a noticeable lagged effect. This can be clearly seen from 03-06-2022 to 03-08-2022 when there were a large number of anti-war protests in Russia leading to a drop in anger and negativity.
 
 Additionally, we can also look at the correlation between the event type and sentiment to provide context.
 
-![Heatmap](/assets/images/posts/analyzing-tweets-2022-russian-invasion-of-ukraine/image3.png)
+![Heatmap](/assets/images/posts/analyzing-tweets-2022-russian-invasion-of-ukraine/image3.png){: .on-light}
 
 While not perfect, we can see that  types such as protests were positively correlated with positivity and negatively correlated with sadness, whereas event types such as violence against civilians were correlated with anger.
 
----
-
-Header Image by Joshua Hoehne on Unsplash

@@ -14,9 +14,11 @@ description: "An implementation of Tetris in PyGame"
 category: project
 author: kavishhukmani
 externalLink: false
+links:
+  - label: Source
+    url: https://github.com/DoubleGremlin181/Tetris
 ---
-### Controls
-<div class="datatable-begin"></div>
+## Controls
 
 Action                                | Button 1 | Button 2
 ------------------------------------- | -------- | ---------------
@@ -27,15 +29,10 @@ Rotate Block                          | W        | Up Arrow Key
 Hold Block                            | H        | Spacebar
 Quit Game                             | Q        | Escape
 
-<div class="datatable-end"></div>
+## Notable Rules
 
-
-### Notable Rules
 * Score is rows cleared * 10
 * Fall speed increases with score
 
-![Markdown Image](/assets/images/posts/pygame-tetris/tetris.png)
+![PyGame Tetris gameplay screenshot](/assets/images/posts/pygame-tetris/tetris.png)
 <figcaption class="caption">Screenshot</figcaption>
-
-
-[View source code on GitHub](https://github.com/DoubleGremlin181/Tetris)

@@ -2,16 +2,25 @@
 layout: page
 title: Blog
 ---
-<section class="list">
-	{% if site.posts.size == 0 %}
-		<p class="text-center">Nothing published yet!</p>
-	{% else %}
-		{% for post in site.posts %}
-			{% if post.category == 'blog' %}
-				{% if post.hidden != true %}
-					{% include blog-post.html %}
-				{% endif %}
-			{% endif %}
-		{% endfor %}
-	{% endif %}
-</section>
+<div class="page-title">
+    <h1>Blog</h1>
+    <a href="{{ site.url }}/tags">Tags{% include icon.html name="forward" %}</a>
+</div>
+{% assign posts = site.posts | where: "category", "blog" | where_exp: "post", "post.hidden != true" %}
+{% if posts.size == 0 %}
+    <p>Nothing published yet!</p>
+{% else %}
+    <div class="years">
+    {% assign years = posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+    {% for year in years %}
+        <section class="year">
+            <h2>{{ year.name }}</h2>
+            <div>
+                {% for post in year.items %}
+                <a class="row" href="{{ site.url }}{{ post.url }}"><span class="row-title">{{ post.title }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d" }}</time></a>
+                {% endfor %}
+            </div>
+        </section>
+    {% endfor %}
+    </div>
+{% endif %}

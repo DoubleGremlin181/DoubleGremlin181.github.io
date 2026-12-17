@@ -1,0 +1,6 @@
+<div class="contact-links">
+    {% if include.resume and site.resume %}<a href="{% if site.resume-external %}{{ site.resume-url }}{% else %}{{ site.url }}/{{ site.resume-url }}{% endif %}">{% include icon.html name="file" %}Résumé</a>{% endif %}
+    {% if site.github %}<a href="https://github.com/{{ site.github }}">{% include icon.html name="github" %}GitHub</a>{% endif %}
+    {% if site.linkedin %}<a href="https://www.linkedin.com/in/{{ site.linkedin }}">{% include icon.html name="linkedin" %}LinkedIn</a>{% endif %}
+    {% if site.email %}<a href="mailto:{{ site.email }}">{% include icon.html name="mail" %}Email</a>{% endif %}
+</div>

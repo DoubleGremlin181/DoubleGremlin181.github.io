@@ -13,8 +13,10 @@ description: "Generate customized cover letters using your resume and job listin
 category: project
 author: kavishhukmani
 externalLink: false
+links:
+  - label: Source
+    url: https://github.com/DoubleGremlin181/cover-letter-llm
 ---
-[View source code on GitHub](https://github.com/DoubleGremlin181/cover-letter-llm)
 
 ## Introduction
 
@@ -51,7 +53,7 @@ Make sure you have [Poetry](https://python-poetry.org/) installed.
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/DoubleGremlin81/cover-letter-llm.git
+git clone https://github.com/DoubleGremlin181/cover-letter-llm.git
 cd cover-letter-llm
 ```
 
@@ -66,7 +68,6 @@ poetry install
 ```bash
 echo "OPENAI_API_KEY=<your-openai-api-key>" >> .env
 ```
-
 
 ### Run the Application
 
@@ -85,7 +86,9 @@ poetry run streamlit run app.py
 Resume: [Resume](https://github.com/DoubleGremlin181/cover-letter-llm/tree/master/assets/senior-data-scientist-resume-example.pdf)  
 Job Listing: [Job Listing](https://boards.greenhouse.io/applovin/jobs/4306104006)
 
-#### Classic Cover Letter
+<details markdown="1">
+<summary>Classic Cover Letter</summary>
+
 Dear Hiring Manager,
 
 I am writing to express my interest in the Data Scientist position at AppLovin. With a decade of experience in data analysis and statistical modeling, I believe I would be a valuable addition to your team.
@@ -102,15 +105,22 @@ Thank you for considering my application. I look forward to the opportunity to d
 
 Sincerely, Terrence Coleman
 
-#### Modern Cover Letter
+</details>
+
+<details markdown="1">
+<summary>Modern Cover Letter</summary>
+
 Hi, I'm Terrence Coleman, an analytically minded self-starter with a decade of experience collaborating with cross-functional teams to ensure data accuracy and integrity. I have a strong background in data analysis, statistical expertise, and data visualization using tools like Python and SQL. I have successfully led teams and implemented predictive modeling to drive business efficiency and strategic goals. I am excited about the opportunity to join AppLovin as a Data Scientist and apply my skills to analyze large datasets, uncover insights, and provide valuable recommendations to drive the advertising technology forward. With my strong analytical and problem-solving abilities, attention to detail, and effective communication skills, I am confident that I would be a great fit for this role. I look forward to the opportunity to contribute to AppLovin's success. Thank you for considering my application.
 
+</details>
 
 ### Example 2
 Resume: [Resume](https://github.com/DoubleGremlin181/cover-letter-llm/tree/master/assets/senior-data-scientist-resume-example.pdf)  
-Job Listing: [Job Listing](https://jobs.lever.co/Grid/6d7c0bcb-61ff-415f-9aa0-c6750b66754f)
+Job Listing: [Job Listing](https://jobs.lever.co/Grid/6d7c0bcb-61ff-415f-9aa0-c6750b66754f){: .archived}
 
-#### Classic Cover Letter
+<details markdown="1">
+<summary>Classic Cover Letter</summary>
+
 Dear Hiring Manager,
 
 I am excited to apply for the Staff Data Scientist position at Grid. With my decade of experience in data science and analytics, I am confident that I can make a significant impact on Grid's progress and contribute to the success of its users.
@@ -125,5 +135,11 @@ I am eager to join Grid and help build out the data science team and practice. I
 
 Sincerely, Terrence Coleman
 
-#### Modern Cover Letter
+</details>
+
+<details markdown="1">
+<summary>Modern Cover Letter</summary>
+
 Hi, I'm Terrence Coleman, an analytically minded self-starter with a decade of experience in data science and analysis. I have a strong background in statistical inference and machine learning, which aligns well with Grid's need for a Staff Data Scientist. In my current role at Best Buy, I led data extraction efforts and built a recommendation engine that resulted in increased revenue. Additionally, I developed customer attrition models and improved monthly retention. My experience at 2U allowed me to optimize algorithms and improve learning platforms through A/B testing. I have also worked extensively with Python, SQL, and Excel to extract and analyze data. With my expertise in data science, autonomy, and domain knowledge in the financial industry, I believe I would be a great fit for Grid's team. I am excited to contribute to Grid's mission of leveling the financial playing field and would love the opportunity to further discuss how my skills and experience can benefit your company. Thank you for considering my application.
+
+</details>

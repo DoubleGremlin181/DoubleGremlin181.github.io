@@ -21,7 +21,7 @@ I created some visualizations to show the spread of COVID-19 using [Flourish](ht
 
 <div class="flourish-embed flourish-bar-chart-race" data-src="visualisation/2301431" data-url="https://flo.uri.sh/visualisation/2301431/embed"><script src="https://public.flourish.studio/resources/embed.js"></script></div>
 
-Data was pulled from the [COVID19-India API](https://api.covid19india.org/).<br>
+Data was pulled from the [COVID19-India API](https://api.covid19india.org/){: .archived}.<br>
 You can find a cleaned version of the data I used [here](/assets/documents/covid-19-visualizations/India-time-series-COVID-19-cases-by-state.csv).
 
 

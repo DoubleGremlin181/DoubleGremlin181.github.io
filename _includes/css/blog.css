@@ -1,0 +1,19 @@
+/* Blog post extras, scoped to .prose */
+.prose .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0 24px;margin:8px 0 28px}
+.prose .stats>div{display:flex;flex-direction:column;gap:6px;padding:16px 0;border-top:1px solid var(--line);font-size:14px;line-height:20px;color:var(--mut)}
+.prose .stats span{font-size:32px;line-height:1;font-weight:500;color:var(--tx);font-variant-numeric:tabular-nums}
+/* GitHub gist embeds: match the site's code blocks in both themes */
+.prose .gist .gist-file{margin:0 0 16px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.prose .gist .gist-data{background:var(--raised);border-bottom:1px solid var(--line);color:var(--tx)}
+.prose .gist .highlight{background:none}
+.prose .gist .gist-meta{background:var(--raised);color:var(--mut);font-family:"Geist Mono",ui-monospace,monospace}
+.prose .gist .gist-meta a{color:var(--tx2);text-decoration:none}
+.prose .gist table{display:table;font-size:inherit;line-height:inherit;margin:0}
+.prose .gist td{padding:0 10px;border:0}
+.prose .gist .blob-num{color:var(--mut);background:none}
+.prose .gist .blob-code-inner,.prose .gist .pl-smi,.prose .gist .pl-v,.prose .gist .pl-en,.prose .gist .pl-e,.prose .gist .pl-ent{color:var(--tx)}
+.prose .gist .pl-k,.prose .gist .pl-c1,.prose .gist .pl-s .pl-v{color:var(--acc)}
+.prose .gist .pl-s,.prose .gist .pl-pds,.prose .gist .pl-sr{color:var(--str)}
+.prose .gist .pl-c{color:var(--mut)}
+/* Blocks nested in list items: drop the browser's default side margins */
+.prose li>blockquote{margin:0 0 22px}

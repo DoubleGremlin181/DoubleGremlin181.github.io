@@ -1,4 +1,15 @@
 ---
-layout: page
+layout: default
 title: Home
+home: true
 ---
+<div class="home-top">{% include theme-toggle.html %}</div>
+<main class="home">
+    <img class="avatar" src="{{ site.url }}/{{ site.picture }}" alt="{{ site.title }}" width="104" height="104">
+    <h1>{{ site.title }}</h1>
+    <p class="bio">{{ site.bio }}</p>
+    {% include contact-links.html %}
+    <nav aria-label="Main">
+        {% include nav-links.html %}
+    </nav>
+</main>

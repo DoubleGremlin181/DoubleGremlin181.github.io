@@ -2,77 +2,38 @@
 layout: page
 title: Tags
 ---
-<section class="list">
-    <h1 class="title">Tags</h1>
+<h1 class="page-title">Tags</h1>
+{% comment %}
+Sort tags by how many visible posts use them, most first; ties fall back to name.
+Each entry is "<99 - count>|<tag>" so a plain string sort orders them.
+{% endcomment %}
+{% assign entries = "" | split: "" %}
+{% for tag in site.tags %}
+    {% assign visible = tag[1] | where_exp: "post", "post.hidden != true" %}
+    {% if visible.size > 0 %}
+        {% assign key = 99 | minus: visible.size | prepend: "00" | slice: -2, 2 | append: "|" | append: tag[0] %}
+        {% assign entries = entries | push: key %}
+    {% endif %}
+{% endfor %}
+{% assign entries = entries | sort %}
 
-    {% comment %}
-    Sort tags by frequency using Jekyll's sort filter
-    We'll create a simple array and sort by size
-    {% endcomment %}
-    {% assign sorted_tags = site.tags | sort %}
-    {% assign tags_by_frequency = '' | split: '' %}
-    
-    {% comment %}
-    Build array with tag names and counts, then sort manually
-    Use inverted count (99 minus count) so higher counts come first when sorted
-    For ties, tags will be alphabetically sorted
-    Format: inverted_count|actual_count|tag_name
-    {% endcomment %}
-    {% for tag in site.tags %}
-        {% assign tag_size = tag[1].size %}
-        {% assign inverted_size = 99 | minus: tag_size %}
-        {% if inverted_size >= 10 %}
-            {% assign prefix = inverted_size %}
-        {% else %}
-            {% assign prefix = '0' | append: inverted_size %}
-        {% endif %}
-        {% if tag_size >= 10 %}
-            {% assign size_str = tag_size %}
-        {% else %}
-            {% assign size_str = '0' | append: tag_size %}
-        {% endif %}
-        {% assign tag_entry = prefix | append: '|' | append: size_str | append: '|' | append: tag[0] %}
-        {% assign tags_by_frequency = tags_by_frequency | push: tag_entry %}
+<div class="chips">
+    {% for entry in entries %}
+        {% assign name = entry | split: "|" | last %}
+        {% assign count = entry | split: "|" | first | plus: 0 | minus: 99 | abs %}
+        <a class="chip" href="#{{ name | slugify }}">{{ name }}<span>{{ count }}</span></a>
     {% endfor %}
-    
-    {% assign tags_by_frequency = tags_by_frequency | sort %}
+</div>
 
-    {% comment %}
-    Display sorted tags with post counts
-    {% endcomment %}
-    {% for tag_entry in tags_by_frequency %}
-        {% assign tag_parts = tag_entry | split: '|' %}
-        {% assign tag_count = tag_parts[1] | plus: 0 %}
-        {% assign tag_name = tag_parts[2] %}
-        <a class="item" href="#{{ tag_name | slugify }}">{{ tag_name }} ({{ tag_count }})</a>
-    {% endfor %}
-</section>
-
-<hr>
-
-<section class="tag-list">
-    {% comment %}
-    Display tag sections in the same sorted order
-    {% endcomment %}
-    {% for tag_entry in tags_by_frequency %}
-        {% assign tag_parts = tag_entry | split: '|' %}
-        {% assign tag_name = tag_parts[2] %}
-        
-        <h2 class="title" id="{{ tag_name | slugify }}">#{{ tag_name }}</h2>
-
-        <ul class="list">
-            {% for post in site.tags[tag_name] %}
-                {% if post.title != null %}
-                    <li class="item">
-                        <a class="url" href="{{ site.url }}{{ post.url }}">
-                            <aside class="date"><time datetime="{{ post.date | date:"%d-%m-%Y" }}">{{ post.date | date: "%b %d %Y" }}</time></aside>
-                            <h3 class="title">{{ post.title }}</h3>
-                        </a>
-                    </li>
-                {% endif %}
+{% for entry in entries %}
+    {% assign name = entry | split: "|" | last %}
+    <section class="tag" id="{{ name | slugify }}">
+        <h2>#{{ name }}</h2>
+        <div>
+            {% assign tagged = site.tags[name] | where_exp: "post", "post.hidden != true" %}
+            {% for post in tagged %}
+            <a class="row" href="{{ site.url }}{{ post.url }}"><span class="row-title">{{ post.title }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d %Y" }}</time></a>
             {% endfor %}
-        </ul>
-
-        <div class="breaker"></div>
-    {% endfor %}
-</section>
+        </div>
+    </section>
+{% endfor %}

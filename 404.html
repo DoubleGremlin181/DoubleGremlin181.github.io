@@ -1,14 +1,9 @@
 ---
-layout: default
+layout: page
 permalink: /404.html
 ---
-
-<section class="lost-container">
-  <h1 style=font-size:64px>404</h1>
-  <h2><a href="https://xkcd.com/1969/">This content is not available in your country</a></h2>
-  <br />
-  <br />
-  <a href="/">Take me home!</a>
-  <hr>
-
-</section>
+<div class="lost">
+    <div class="art">{% include art/404.svg %}<span>0.00° N, 0.00° E</span></div>
+    <h1><a href="https://xkcd.com/1969/">This content is not available in your country</a></h1>
+    <a class="button" href="{{ site.url }}/">{% include icon.html name="back" %}Take me home!</a>
+</div>
