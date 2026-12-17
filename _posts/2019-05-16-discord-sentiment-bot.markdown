@@ -13,16 +13,18 @@ description: "A simple bot that analysis the sentiment of a message using the Te
 category: project
 author: kavishhukmani
 externalLink: false
+links:
+  - label: Add to Discord
+    url: https://discord.com/api/oauth2/authorize?client_id=415910732908068874&permissions=0&scope=bot
+  - label: Source
+    url: https://github.com/DoubleGremlin181/Sentiment-Bot
 ---
-A simple bot that analysis the sentiment of a message using the TextBlob library.
-
-<img src="/assets/images/posts/discord-sentiment-bot/Discord-Logo-Color.png" alt="Discord Logo" width="32"/> [Server Invite Link](https://discordapp.com/api/oauth2/authorize?client_id=415910732908068874&permissions=0&scope=bot)
-
-
 The bot requires no special permissions to run and can be called by prefixing a sentence with the following
-> s.text
+
+```
+s.text
+```
 
 It respondes with the sentiment of the suffixed statement and whether it is subjective or not.
 
 I have hosted it on a Heroku dyno. If you prefer, you can also host it yourself using the repo.
-[Source Code](https://github.com/DoubleGremlin181/Sentiment-Bot)

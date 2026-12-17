@@ -39,7 +39,7 @@ $$Y_i = f(X_i, \beta) + \varepsilon_i$$
 ### Improved Tags Page
 
 Tags are now **counted** and **sorted** by most common for easier navigation  
-[View Tags →](/tags)
+[View Tags →](/tags/)
 
 ### Sitemap
 

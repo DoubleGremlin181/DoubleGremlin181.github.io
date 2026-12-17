@@ -14,9 +14,10 @@ description: "Find out what Pepe represents you"
 category: project
 author: kavishhukmani
 externalLink: false
+links:
+  - label: Try it on Instagram
+    url: https://www.instagram.com/a/r/?effect_id=186688162731890
 ---
-[Instagram Link](https://www.instagram.com/a/r/?effect_id=186688162731890)
-
 An AR filter built using Facebook's own Spark AR Studio. It follows the trend of 'What x am I?' filters.
 
 Press and hold the shutter button to run it.

@@ -17,22 +17,22 @@ externalLink: false
 mathjax: false
 plotting: false
 links:
+  - label: Live demo
+    url: https://circuit-sketch.kavi.sh/
   - label: Source
     url: https://github.com/DoubleGremlin181/circuit-sketch
 ---
 
 Draw shapes and match them against real Formula 1 circuit layouts using shape recognition algorithms.
 
-🏎️ **[Live Demo: https://circuit-sketch.kavi.sh/](https://circuit-sketch.kavi.sh/)**
-
 ## Features
 
-- 🎨 **Draw & Match**: Draw shapes to match F1 circuits with instant feedback
-- 🏎️ **Browse Circuits**: Explore all F1 circuits with detailed information
-- 📊 **Multiple Algorithms**: Choose between Hausdorff, Frechet, or turning angle matching
-- 📚 **Rich Data**: Pre-loaded Wikipedia facts and statistics
-- 🌓 **Dark Mode**: Full theme support
-- ⚡ **Static Hosting**: No server required, works offline
+- **Draw & Match**: Draw shapes to match F1 circuits with instant feedback
+- **Browse Circuits**: Explore all F1 circuits with detailed information
+- **Multiple Algorithms**: Choose between Hausdorff, Frechet, or turning angle matching
+- **Rich Data**: Pre-loaded Wikipedia facts and statistics
+- **Dark Mode**: Full theme support
+- **Static Hosting**: No server required, works offline
 
 ## Quick Start
 
@@ -45,7 +45,7 @@ npm run dev
 
 The site is automatically deployed to GitHub Pages at [circuit-sketch.kavi.sh](https://circuit-sketch.kavi.sh/) on every push to the main branch via GitHub Actions.
 
-**⚠️ First-time setup required:** To enable deployment, configure GitHub Pages in repository settings:
+**First-time setup required:** To enable deployment, configure GitHub Pages in repository settings:
 
 1. Go to Settings → Pages
 2. Set "Source" to **GitHub Actions** (not "Deploy from a branch")
@@ -56,11 +56,13 @@ The site is automatically deployed to GitHub Pages at [circuit-sketch.kavi.sh](h
 Circuit layouts and Wikipedia data are stored locally in `src/data/` and updated monthly via GitHub Actions.
 
 **Manual update:**
+
 ```bash
 npm run data:pull
 ```
 
 **Individual updates:**
+
 ```bash
 npm run data:circuits     # Update circuit layouts from bacinger/f1-circuits
 npm run data:wikipedia    # Update Wikipedia data

@@ -14,11 +14,11 @@ category: project
 author: kavishhukmani
 externalLink: false
 links:
+  - label: Try it out
+    url: https://fast-travel.kavi.sh/
   - label: Source
     url: https://github.com/DoubleGremlin181/fast-travel
 ---
-
-**[Try it out](https://fast-travel.kavi.sh/)**
 
 Fast Travel is a Bunnylol-inspired, configurable, command-based search engine replacement that you can easily host on GitHub Pages. It streamlines your searches and navigates the web quickly with a lightweight, static engine designed for speed and simplicity.
 
@@ -56,52 +56,56 @@ For example:
 5. **Replace Your Search Engine:**  
    Follow these steps to replace your default search engine in popular browsers:
 
-    <details>
-    <summary><strong>Chrome on Windows/MacOS</strong></summary>
+<details markdown="1">
+<summary>Chrome on Windows/MacOS</summary>
 
-    1. Open **Settings > Search Engine > Manage search engines** or paste `chrome://settings/searchEngines` into your address bar.
-    2. In the "Site search" (or "Other search engines") section, click **Add**.
-    3. Fill in the details:
-    - **Search engine:** Fast Travel
-    - **Shortcut:** (e.g., `ft`)
-    - **URL:** `https://fast-travel.yourdomain.com?q=%s`
-    4. Click **Add**.
-    5. Next to your new entry, click the menu icon and select **Make default**.
-    </details>
+1. Open **Settings > Search Engine > Manage search engines** or paste `chrome://settings/searchEngines` into your address bar.
+2. In the "Site search" (or "Other search engines") section, click **Add**.
+3. Fill in the details:
+   - **Search engine:** Fast Travel
+   - **Shortcut:** (e.g., `ft`)
+   - **URL:** `https://fast-travel.yourdomain.com?q=%s`
+4. Click **Add**.
+5. Next to your new entry, click the menu icon and select **Make default**.
 
-    <details>
-    <summary><strong>Chrome on Android/iOS</strong></summary>
+</details>
 
-    1. Visit your Fast Travel page (e.g., `https://fast-travel.yourdomain.com`).
-    2. Perform a search using Fast Travel. (Don't skip this step.)
-    3. Tap the three dots in the top-right corner.
-    4. Choose **Settings**, then **Search engine**.
-    5. Select **Fast Travel** from the "Recently visited" section.
-    </details>
+<details markdown="1">
+<summary>Chrome on Android/iOS</summary>
 
-    <details>
-    <summary><strong>Firefox on Windows/MacOS</strong></summary>
+1. Visit your Fast Travel page (e.g., `https://fast-travel.yourdomain.com`).
+2. Perform a search using Fast Travel. (Don't skip this step.)
+3. Tap the three dots in the top-right corner.
+4. Choose **Settings**, then **Search engine**.
+5. Select **Fast Travel** from the "Recently visited" section.
 
-    1. Visit your Fast Travel page (e.g., `https://fast-travel.yourdomain.com`).
-    2. Right-click on the address bar and choose **Add Fast Travel**.
-    3. Open the hamburger menu in the top-right corner, then go to **Settings > Search**.
-    4. In the "Default Search Engine" section, select **Fast Travel** from the drop-down menu.
-    </details>
+</details>
 
-    <details>
-    <summary><strong>Firefox on Android/iOS</strong></summary>
+<details markdown="1">
+<summary>Firefox on Windows/MacOS</summary>
 
-    1. Tap the three dots in the top-right corner.
-    2. Choose **Settings**, then **Search**.
-    3. Select **Default Search Engine**, then **+ Add Search Engine**
-    4. Fill in the details:
-    - **Name:** Fast Travel
-    - **Search string URL:** `https://fast-travel.yourdomain.com?q=%s`
-    5. Select Fast Travel
-    </details>
+1. Visit your Fast Travel page (e.g., `https://fast-travel.yourdomain.com`).
+2. Right-click on the address bar and choose **Add Fast Travel**.
+3. Open the hamburger menu in the top-right corner, then go to **Settings > Search**.
+4. In the "Default Search Engine" section, select **Fast Travel** from the drop-down menu.
 
-    **Note:**  
-     Using a custom domain (like `fast-travel.yourdomain.com` or `yourdomain.com`) is preferred over a subdirectory deployment for optimal compatibility.
+</details>
+
+<details markdown="1">
+<summary>Firefox on Android/iOS</summary>
+
+1. Tap the three dots in the top-right corner.
+2. Choose **Settings**, then **Search**.
+3. Select **Default Search Engine**, then **+ Add Search Engine**
+4. Fill in the details:
+   - **Name:** Fast Travel
+   - **Search string URL:** `https://fast-travel.yourdomain.com?q=%s`
+5. Select Fast Travel
+
+</details>
+
+**Note:**  
+Using a custom domain (like `fast-travel.yourdomain.com` or `yourdomain.com`) is preferred over a subdirectory deployment for optimal compatibility.
 
 ## How the Commands Work
 

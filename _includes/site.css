@@ -84,7 +84,7 @@ div.page-title a:hover{color:var(--tx)}
 .card-desc{margin-top:-6px;font-size:14px;line-height:20px;color:var(--tx2)}
 
 /* About */
-.prose.about{font-size:19px;line-height:32px}
+.prose.about{max-width:720px;font-size:19px;line-height:32px}
 .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),max-content));gap:8px 32px;padding:40px 0 0;margin-top:24px;border-top:1px solid var(--line)}
 .contact h2{margin:0;padding-top:11px;font-size:15px;line-height:22px;color:var(--tx2)}
 
@@ -124,7 +124,7 @@ div.page-title a:hover{color:var(--tx)}
 .prose li+li{margin-top:8px}
 .prose li::marker{color:var(--mut)}
 .prose code{font-family:"Geist Mono",ui-monospace,monospace;font-size:.82em;background:var(--raised);padding:2px 6px;border-radius:4px;color:var(--tx)}
-.prose pre{background:var(--raised);padding:16px 20px;border-radius:8px;overflow-x:auto}
+.prose pre{background:var(--raised);padding:16px 20px;border-radius:8px;overflow-x:auto;font-size:13px;line-height:22px}
 .prose .highlighter-rouge pre,.prose .highlight{margin:0}
 .prose pre code{background:none;padding:0;font-size:13px;line-height:22px}
 .prose img{display:block;max-width:100%;height:auto;border-radius:8px;margin:0 auto}
@@ -136,7 +136,7 @@ div.page-title a:hover{color:var(--tx)}
 .prose blockquote p{margin:0}
 .prose hr,.prose .breaker{border:0;border-top:1px solid var(--line);margin:40px 0;height:0}
 .prose details{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.prose details+details{margin-top:-23px}
+.prose>details+details{margin-top:-23px}
 .prose summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;color:var(--tx);font-size:16px;cursor:pointer;list-style:none}
 .prose summary::-webkit-details-marker{display:none}
 .prose summary::after{content:"";flex:none;width:8px;height:8px;margin-right:4px;border-right:1.5px solid var(--mut);border-bottom:1.5px solid var(--mut);transform:rotate(45deg);transition:transform .15s}

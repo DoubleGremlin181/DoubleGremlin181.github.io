@@ -36,10 +36,17 @@ I left it running for the entire month of October. Here are the results.
 
 ## Key Metrics and Plots
 
-• Wash Connect operates 451 laundry rooms in San Francisco with 2,095 washers and 2,023 dryers  
-• Most Wash operated locations have fewer than 10 machines, likely condos and smaller apartments  
-• While most rooms have a 1:1 W/D ratio, that’s not always the case. Additionally, Dryer usage is typically higher because the cycles run longer  
-• Time of day matters far more than day of week. That being said, the peak laundry time is Sunday 11 a.m.
+<div class="stats">
+  <div><span>451</span>laundry rooms</div>
+  <div><span>2,095</span>washers</div>
+  <div><span>2,023</span>dryers</div>
+  <div><span>11 a.m.</span>peak, on Sundays</div>
+</div>
+
+- Wash Connect operates 451 laundry rooms in San Francisco with 2,095 washers and 2,023 dryers
+- Most Wash operated locations have fewer than 10 machines, likely condos and smaller apartments
+- While most rooms have a 1:1 W/D ratio, that’s not always the case. Additionally, Dryer usage is typically higher because the cycles run longer
+- Time of day matters far more than day of week. That being said, the peak laundry time is Sunday 11 a.m.
 
 ### Laundry Room Locations by Neighborhood
 
@@ -49,9 +56,8 @@ I left it running for the entire month of October. Here are the results.
 
 {% include plots/san-francisco-laundry-analysis/citywide_usage_timeseries.html %}
 
-<br/>
 <details>
-<summary><b>Trends by Neighborhood (Click to expand)</b></summary>
+<summary>Trends by Neighborhood</summary>
 {% include plots/san-francisco-laundry-analysis/neighborhood_usage_timeseries.html %}
 </details>
 
