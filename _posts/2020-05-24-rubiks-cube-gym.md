@@ -8,8 +8,6 @@ tag:
 - python
 image: /assets/images/posts/rubiks-cube-gym/twitsy-puzzles.jpg
 headerImage: true
-projects: true
-hidden: false
 description: "An OpenAI Gym environment for various twisty puzzles"
 category: project
 author: kavishhukmani

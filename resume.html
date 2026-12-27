@@ -2,23 +2,20 @@
 layout: null
 sitemap: false
 ---
-<!DOCTYPE html>
+{% if site.resume %}{% assign resume_url = site.resume-url %}{% unless site.resume-external %}{% assign resume_url = "/" | append: site.resume-url %}{% endunless %}{% else %}{% assign resume_url = "/" %}{% endif %}<!DOCTYPE html>
 <html>
 <head>
     <meta charset="utf-8">
-    <title>Redirecting to Resume...</title>
-    {% assign resume_url = site.resume-url %}
-    {% unless site.resume-external %}
-        {% assign resume_url = site.url | append: "/" | append: site.resume-url %}
-    {% endunless %}
-    <link rel="canonical" href="{{ resume_url }}" />
-    {% if site.analytics-google %}
+    <meta name="robots" content="noindex">
+    <title>Redirecting{% if site.resume %} to Resume{% endif %}...</title>
+    <link rel="canonical" href="{{ resume_url | absolute_url }}" />
+    {% if site.resume and site.analytics-google and jekyll.environment == "production" %}
         {% include analytics-google.html %}
         <script>
             var resumeUrl = '{{ resume_url }}';
             gtag('event', 'resume_redirect', {
                 'event_category': 'navigation',
-                'event_label': resumeUrl,
+                'event_label': '{{ resume_url | absolute_url }}',
                 'transport_type': 'beacon',
                 'event_callback': function() { window.location.href = resumeUrl; }
             });
@@ -29,6 +26,6 @@ sitemap: false
     {% endif %}
 </head>
 <body>
-    <p>Redirecting to <a href="{{ resume_url }}">resume</a>...</p>
+    <p>Redirecting to <a href="{{ resume_url }}">{% if site.resume %}resume{% else %}home{% endif %}</a>...</p>
 </body>
 </html>

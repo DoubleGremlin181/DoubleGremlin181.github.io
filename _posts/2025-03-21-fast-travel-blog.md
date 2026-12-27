@@ -7,8 +7,6 @@ tag:
 - websites
 image: /assets/images/posts/fast-travel/header.png
 headerImage: true
-projects: true
-hidden: false
 description: "Supercharge your search bar"
 category: project
 author: kavishhukmani

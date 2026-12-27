@@ -6,23 +6,37 @@ layout: compress
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||{% if site.dark-theme == "auto" %}(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"){% elsif site.dark-theme %}"dark"{% else %}"light"{% endif %}}catch(e){}</script>
+    <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
+    {% comment %}
+    Theme: follow the default (the system setting when dark-theme is auto) until the
+    visitor presses the toggle; remember that choice, and forget it again once it
+    matches the default. Runs before the body renders, so there is no flash.
+    {% endcomment %}
+    <script>(function(){var d=document.documentElement,q=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)");
+function base(){return {% if site.dark-theme == "auto" %}q&&q.matches?"dark":"light"{% elsif site.dark-theme %}"dark"{% else %}"light"{% endif %}}
+function saved(){try{return localStorage.getItem("theme")}catch(e){return null}}
+function apply(t){d.dataset.theme=t;var c=t==="dark"?"#161513":"#f7f4ee";[].forEach.call(document.querySelectorAll('meta[name="theme-color"]'),function(m){m.content=c})}
+function sync(){apply(saved()||base())}
+sync();
+if(q){q.addEventListener?q.addEventListener("change",sync):q.addListener(sync)}
+window.addEventListener("storage",function(e){if(e.key==="theme")sync()});
+window.toggleTheme=function(){var t=d.dataset.theme==="dark"?"light":"dark";apply(t);try{t===base()?localStorage.removeItem("theme"):localStorage.setItem("theme",t)}catch(e){}};
+})();</script>
 
     {% if site.analytics-google and jekyll.environment == "production" %}
         {% include analytics-google.html %}
     {% endif %}
 
-    <meta name="author" content="{{ site.title }}">
-
     {% seo %}
 
+    {% if page.hidden %}<meta name="robots" content="noindex">{% endif %}
+
     <link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
 
     {% include favicon.html %}
 
-    <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ site.url }}{{ "/feed.xml" }}" />
+    <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="/feed.xml" />
 
     <style>{% capture css %}{% include site.css %}{% endcapture %}{{ css | scssify }}</style>
 
@@ -40,6 +54,6 @@ layout: compress
         {{ content }}
         {% include footer.html %}
     </div>
-    <script>document.querySelector(".theme-toggle").addEventListener("click",function(){var d=document.documentElement,t=d.dataset.theme==="dark"?"light":"dark";d.dataset.theme=t;try{localStorage.setItem("theme",t)}catch(e){}});</script>
+    <script>document.querySelector(".theme-toggle").addEventListener("click",toggleTheme);</script>
 </body>
 </html>

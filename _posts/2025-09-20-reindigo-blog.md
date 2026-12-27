@@ -5,10 +5,7 @@ date: 2025-09-20 19:38
 tag:
 - websites
 - github
-image: none
 headerImage: false
-projects: true
-hidden: false
 description: "Continuing the legacy of Indigo"
 category: project
 author: kavishhukmani

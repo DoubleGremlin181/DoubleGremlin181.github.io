@@ -4,9 +4,9 @@ title: Blog
 ---
 <div class="page-title">
     <h1>Blog</h1>
-    <a href="{{ site.url }}/tags">Tags{% include icon.html name="forward" %}</a>
+    <a href="/tags/">Tags{% include icon.html name="forward" %}</a>
 </div>
-{% assign posts = site.posts | where: "category", "blog" | where_exp: "post", "post.hidden != true" %}
+{% assign posts = site.posts | where: "category", "blog" %}
 {% if posts.size == 0 %}
     <p>Nothing published yet!</p>
 {% else %}
@@ -17,7 +17,7 @@ title: Blog
             <h2>{{ year.name }}</h2>
             <div>
                 {% for post in year.items %}
-                <a class="row" href="{{ site.url }}{{ post.url }}"><span class="row-title">{{ post.title }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d" }}</time></a>
+                <a class="row" href="{{ post.url }}"><span class="row-title">{{ post.title }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d" }}</time></a>
                 {% endfor %}
             </div>
         </section>
