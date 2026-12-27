@@ -7,8 +7,6 @@ tag:
 - genai
 image: /assets/images/posts/cover-letter-llm/logo.png
 headerImage: true
-projects: true
-hidden: false
 description: "Generate customized cover letters using your resume and job listings"
 category: project
 author: kavishhukmani

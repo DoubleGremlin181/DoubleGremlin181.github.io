@@ -1,9 +1,12 @@
 # main text of home
 title: Kavish Hukmani
-bio: Applied AI and Data Science expert in San Francisco.
+bio: &bio Applied AI and Data Science expert in San Francisco.
 
-# twitter summary info
-description: My very own website
+# default meta description for search results and link previews (same as bio)
+description: *bio
+
+# the site's own layouts are the whole theme; turn off GitHub Pages' default (Primer)
+theme: null
 
 # better with square images
 picture: assets/images/profile-240.jpg
@@ -50,15 +53,22 @@ blog: true
 # do you want to show the "tags" inside the posts?
 show-tags: true
 
-# add default values to specific pages or layouts
+# Hidden posts live in _hidden/ instead of _posts/. They keep their URL but are
+# left out of the Blog, Projects and Tags pages, the RSS feed and sitemap.xml,
+# and ask search engines not to index them.
+collections:
+  hidden:
+    output: true
+    permalink: /:title/
+
 defaults:
   - scope:
-      path: "" # an empty string here means all files in the project
-      layout: "post"
+      path: ""
+      type: hidden
     values:
-      # setting all post to not hidden by default,
-      # can be overridden in the front matter for a specific post
-      hidden: false
+      layout: post
+      hidden: true
+      sitemap: false
 
 sass:
   style: compressed
@@ -83,6 +93,7 @@ exclude:
     "Gemfile.lock",
     "vendor",
     "docker-compose.yml",
+    "Dockerfile",
     "LICENSE.md",
     "assets/resume", # hidden while resume is false
   ]

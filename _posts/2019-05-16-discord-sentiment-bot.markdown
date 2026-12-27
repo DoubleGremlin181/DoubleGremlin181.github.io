@@ -7,8 +7,6 @@ tag:
 - python
 image: /assets/images/posts/discord-sentiment-bot/bot-dp.jpeg
 headerImage: true
-projects: true
-hidden: false
 description: "A simple bot that analysis the sentiment of a message using the TextBlob library."
 category: project
 author: kavishhukmani

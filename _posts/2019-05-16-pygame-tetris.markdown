@@ -8,8 +8,6 @@ tag:
 - pygame
 image: /assets/images/posts/pygame-tetris/tetris-logo.png
 headerImage: true
-projects: true
-hidden: false
 description: "An implementation of Tetris in PyGame"
 category: project
 author: kavishhukmani

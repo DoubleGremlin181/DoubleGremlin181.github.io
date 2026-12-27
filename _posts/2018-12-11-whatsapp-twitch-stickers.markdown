@@ -8,8 +8,6 @@ tag:
 - android
 image: /assets/images/posts/whatsapp-twitch-stickers/whatsapp-twitch-stickers.png
 headerImage: true
-projects: true
-hidden: false
 description: "Popular Twitch emotes for WhatsApp"
 category: project
 author: kavishhukmani

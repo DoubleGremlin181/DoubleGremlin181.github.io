@@ -1,9 +1,9 @@
-# no version needed since 2020
-
+# Local preview: docker compose up, then open http://localhost:4000
 services:
   jekyll:
-    image: bretfisher/jekyll-serve
+    build: .
     volumes:
       - .:/site
     ports:
-      - '4000:4000'
+      - "4000:4000"   # site
+      - "35729:35729" # live reload

@@ -8,8 +8,6 @@ tag:
 - data analytics
 image: /assets/images/posts/better-visuals/logo.png
 headerImage: true
-projects: true
-hidden: false
 description: "Interactive and visually appealing dashboards"
 category: project
 author: kavishhukmani

@@ -6,8 +6,6 @@ tag:
 - websites
 - github
 headerImage: false
-projects: true
-hidden: false
 description: "Continuing the legacy of Indigo"
 category: project
 author: kavishhukmani

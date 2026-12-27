@@ -4,16 +4,13 @@ title: Tags
 ---
 <h1 class="page-title">Tags</h1>
 {% comment %}
-Sort tags by how many visible posts use them, most first; ties fall back to name.
+Sort tags by how many posts use them, most first; ties fall back to name.
 Each entry is "<99 - count>|<tag>" so a plain string sort orders them.
 {% endcomment %}
 {% assign entries = "" | split: "" %}
 {% for tag in site.tags %}
-    {% assign visible = tag[1] | where_exp: "post", "post.hidden != true" %}
-    {% if visible.size > 0 %}
-        {% assign key = 99 | minus: visible.size | prepend: "00" | slice: -2, 2 | append: "|" | append: tag[0] %}
-        {% assign entries = entries | push: key %}
-    {% endif %}
+    {% assign key = 99 | minus: tag[1].size | prepend: "00" | slice: -2, 2 | append: "|" | append: tag[0] %}
+    {% assign entries = entries | push: key %}
 {% endfor %}
 {% assign entries = entries | sort %}
 
@@ -30,9 +27,8 @@ Each entry is "<99 - count>|<tag>" so a plain string sort orders them.
     <section class="tag" id="{{ name | slugify }}">
         <h2>#{{ name }}</h2>
         <div>
-            {% assign tagged = site.tags[name] | where_exp: "post", "post.hidden != true" %}
-            {% for post in tagged %}
-            <a class="row" href="{{ site.url }}{{ post.url }}"><span class="row-title">{{ post.title }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d %Y" }}</time></a>
+            {% for post in site.tags[name] %}
+            <a class="row" href="{{ post.url }}"><span class="row-title">{{ post.title }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d %Y" }}</time></a>
             {% endfor %}
         </div>
     </section>

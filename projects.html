@@ -3,10 +3,10 @@ layout: page
 title: Projects
 ---
 <h1 class="page-title">Projects</h1>
-{% assign projects = site.posts | where_exp: "post", "post.projects == true" | where_exp: "post", "post.hidden != true" %}
+{% assign projects = site.posts | where: "category", "project" %}
 <div class="cards">
     {% for post in projects %}
-    <a class="card" href="{% if post.externalLink %}{{ post.externalLink }}{% else %}{{ site.url }}{{ post.url }}{% endif %}">
+    <a class="card" href="{% if post.externalLink %}{{ post.externalLink }}{% else %}{{ post.url }}{% endif %}">
         {% include art.html slug=post.slug %}
         <span class="card-head"><span class="row-title">{{ post.title }}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y" }}</time></span>
         {% if post.description %}<span class="card-desc">{{ post.description }}</span>{% endif %}

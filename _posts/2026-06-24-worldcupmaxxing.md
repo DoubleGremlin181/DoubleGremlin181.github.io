@@ -8,8 +8,6 @@ tag:
 - visualization
 image: /assets/images/posts/worldcupmaxxing/header.jpg
 headerImage: true
-projects: false
-hidden: false
 description: "How many 2026 World Cup matches could a single person actually attend?"
 category: blog
 author: kavishhukmani

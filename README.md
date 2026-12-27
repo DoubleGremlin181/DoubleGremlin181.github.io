@@ -38,12 +38,23 @@ JEKYLL_ENV=production bundle exec jekyll build --baseurl ""
 
 Google Analytics loads only in production builds, so local previews do not send page views.
 
+### With Docker
+
+If you would rather not install Ruby, Docker runs the same Ruby 3.3 and `github-pages` setup:
+
+```sh
+docker compose up
+```
+
+Then open <http://localhost:4000>. The page reloads by itself when you save a file. After changing the `Gemfile`, run `docker compose up --build` to reinstall the gems.
+
 ## Repository layout
 
 | Path | Contents |
 | --- | --- |
 | `_config.yml` | Site settings (see [Configuration](#configuration)). |
 | `_posts/` | Blog posts and projects, one Markdown file each. |
+| `_hidden/` | Hidden posts (see [Hide a post](#hide-a-post)). |
 | `_layouts/` | `default` (page shell), `page` (index pages), `post`, and `compress` (HTML minifier). |
 | `_includes/` | Header, footer, navigation, icons, analytics, MathJax, Bokeh, and `site.css`, which is inlined into every page. |
 | `_includes/art/` | One dot-matrix SVG header illustration per post. |
@@ -54,6 +65,7 @@ Google Analytics loads only in production builds, so local previews do not send 
 | `assets/` | Images, fonts, the résumé PDF, and downloadable files. |
 | `index.html`, `blog.html`, `projects.html`, `tags.html`, `about.md`, `404.html` | Site pages. |
 | `resume.html` | The `/resume` redirect. |
+| `Dockerfile`, `docker-compose.yml` | The Docker preview. |
 
 ## Write a post
 
@@ -83,13 +95,15 @@ externalLink: false
 | `description` | Subtitle under the title, and the meta description for search engines and link previews. |
 | `image` | Social preview image for link previews. The page itself shows the header illustration instead. Leave it out if there is none. |
 | `author` | Key into `_data/authors.yml`; defaults to `author` in `_config.yml`. |
-| `category` | `blog` lists the post on the Blog page. `project` sends its back link and previous/next links to Projects. |
-| `projects` | `true` lists the post on the Projects page as a card. |
-| `hidden` | `true` keeps the post off the Blog, Projects, and Tags pages; its URL still works. It stays in `sitemap.xml` and the RSS feed unless you also set `sitemap: false`. |
+| `category` | `blog` lists the post on the Blog page. `project` lists it on the Projects page as a card, and points its back link and previous/next links at Projects. |
 | `externalLink` | A URL here makes the project card link to that URL instead of the post. |
 | `links` | Buttons under the title (see [Buttons and archived links](#buttons-and-archived-links)). |
 | `mathjax` | `true` loads MathJax for LaTeX on this page. |
 | `plotting` | `true` loads Bokeh for interactive plots on this page. |
+
+### Hide a post
+
+Move the file from `_posts/` to `_hidden/`, keeping its name. The post keeps its URL, but it is left out of the Blog, Projects, and Tags pages, previous/next links, the RSS feed, and `sitemap.xml`, and it asks search engines not to index it. Move it back to publish it again.
 
 ### Header illustration
 
@@ -161,11 +175,12 @@ These `_config.yml` settings control the site:
 | `title` | Site name in the header, footer, and page titles. |
 | `author` | Default post author, a key into `_data/authors.yml`. |
 | `bio` | Tagline on the home page. |
-| `description` | Default meta description for pages without their own. |
+| `description` | Default meta description for pages without their own. Set to the same text as `bio` with a YAML alias (`*bio`). |
 | `picture` | Profile photo shown in the header and on the home page. |
-| `url` | `https://kavi.sh`; used for canonical URLs, the sitemap, and the feed. |
+| `url` | `https://kavi.sh`; used for canonical URLs, the sitemap, and the feed. Links between pages are root-relative (`/blog/`), so they also work in local previews. |
+| `theme` | `null`: turns off GitHub Pages' default theme, since this repository has its own layouts. |
 | `permalink` | `/:title/`; do not change it, or every URL changes. |
-| `dark-theme` | `auto` follows the visitor's system setting; `true` or `false` forces dark or light. Visitors can override it with the toggle in the header, and their choice is saved. |
+| `dark-theme` | `auto` follows the visitor's system setting; `true` or `false` forces dark or light. See [Themes](#built-in-features). |
 | `analytics-google` | Google Analytics measurement ID. Remove it to turn analytics off. |
 | `resume`, `resume-url`, `resume-external` | The Résumé links in the navigation and About page, and the target of `/resume`. With `resume: false` the links are hidden and `/resume` redirects home. To stop publishing the PDF as well, keep `assets/resume` in `exclude`; remove it from `exclude` when turning the résumé back on. |
 | `github`, `linkedin`, `email` | Contact links on the home and About pages. |
@@ -178,7 +193,7 @@ These `_config.yml` settings control the site:
 - **RSS:** `jekyll-feed` generates `/feed.xml`, linked from the footer.
 - **Résumé link:** `/resume` records a `resume_redirect` event in Google Analytics (production builds only), then redirects to the résumé PDF. Replace `assets/resume/KavishHukmani_resume.pdf` to update the résumé.
 - **Tags page:** tags are counted and sorted by how many visible posts use them. Each tag has an anchor, for example `/tags/#python`.
-- **Themes:** light and dark palettes, chosen without a flash of the wrong theme on load.
+- **Themes:** light and dark palettes, chosen without a flash of the wrong theme on load. With `dark-theme: auto`, the site follows the visitor's system setting, and switches live if that setting changes. Pressing the toggle overrides it, and the choice is remembered on that browser. Toggling back to the system setting forgets the override, so the site follows the system again.
 - **Performance:** CSS is inlined, the Geist and Geist Mono fonts are self-hosted in `assets/fonts/`, and pages load no third-party scripts apart from Google Analytics, plus MathJax or Bokeh on the posts that use them and embeds written into a post (Flourish charts, GitHub gists).
 
 ## Update the profile photo
