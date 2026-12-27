@@ -50,6 +50,7 @@ Google Analytics loads only in production builds, so local previews do not send 
 | `_includes/css/` | Extra styles for blog posts and projects. |
 | `_includes/plots/<post-slug>/` | Bokeh plot embeds for a post. |
 | `_data/art.yml` | Captions for the header illustrations. |
+| `_data/authors.yml` | Author names for search-engine metadata, keyed by a post's `author`. |
 | `assets/` | Images, fonts, the résumé PDF, and downloadable files. |
 | `index.html`, `blog.html`, `projects.html`, `tags.html`, `about.md`, `404.html` | Site pages. |
 | `resume.html` | The `/resume` redirect. |
@@ -67,7 +68,6 @@ tag:
 - python
 - visualization
 image: /assets/images/posts/<slug>/header.jpg
-headerImage: true
 description: "One-line summary, shown under the title and in search results"
 category: blog
 author: kavishhukmani
@@ -81,10 +81,11 @@ externalLink: false
 | `date` | Publication date; orders posts and groups the Blog page by year. |
 | `tag` | Tags listed under the title and counted on the Tags page. |
 | `description` | Subtitle under the title, and the meta description for search engines and link previews. |
-| `image` | Social preview image for link previews. The page itself shows the header illustration instead. |
+| `image` | Social preview image for link previews. The page itself shows the header illustration instead. Leave it out if there is none. |
+| `author` | Key into `_data/authors.yml`; defaults to `author` in `_config.yml`. |
 | `category` | `blog` lists the post on the Blog page. `project` sends its back link and previous/next links to Projects. |
 | `projects` | `true` lists the post on the Projects page as a card. |
-| `hidden` | `true` keeps the post off the Blog, Projects, and Tags pages; its URL still works. |
+| `hidden` | `true` keeps the post off the Blog, Projects, and Tags pages; its URL still works. It stays in `sitemap.xml` and the RSS feed unless you also set `sitemap: false`. |
 | `externalLink` | A URL here makes the project card link to that URL instead of the post. |
 | `links` | Buttons under the title (see [Buttons and archived links](#buttons-and-archived-links)). |
 | `mathjax` | `true` loads MathJax for LaTeX on this page. |
@@ -158,6 +159,7 @@ These `_config.yml` settings control the site:
 | Setting | Effect |
 | --- | --- |
 | `title` | Site name in the header, footer, and page titles. |
+| `author` | Default post author, a key into `_data/authors.yml`. |
 | `bio` | Tagline on the home page. |
 | `description` | Default meta description for pages without their own. |
 | `picture` | Profile photo shown in the header and on the home page. |
@@ -165,7 +167,7 @@ These `_config.yml` settings control the site:
 | `permalink` | `/:title/`; do not change it, or every URL changes. |
 | `dark-theme` | `auto` follows the visitor's system setting; `true` or `false` forces dark or light. Visitors can override it with the toggle in the header, and their choice is saved. |
 | `analytics-google` | Google Analytics measurement ID. Remove it to turn analytics off. |
-| `resume`, `resume-url`, `resume-external` | The Résumé link in the navigation, and the target of `/resume`. |
+| `resume`, `resume-url`, `resume-external` | The Résumé links in the navigation and About page, and the target of `/resume`. With `resume: false` the links are hidden and `/resume` redirects home. To stop publishing the PDF as well, keep `assets/resume` in `exclude`; remove it from `exclude` when turning the résumé back on. |
 | `github`, `linkedin`, `email` | Contact links on the home and About pages. |
 | `blog`, `projects`, `about` | Show or hide each page in the navigation. |
 | `show-tags` | Show tags under post titles. |
@@ -174,10 +176,10 @@ These `_config.yml` settings control the site:
 
 - **SEO:** `jekyll-seo-tag` writes the title, description, canonical URL, Open Graph and Twitter tags, and JSON-LD for every page. `jekyll-sitemap` generates `/sitemap.xml`, and `robots.txt` points to it.
 - **RSS:** `jekyll-feed` generates `/feed.xml`, linked from the footer.
-- **Résumé link:** `/resume` records a `resume_redirect` event in Google Analytics, then redirects to the résumé PDF. Replace `assets/resume/KavishHukmani_resume.pdf` to update the résumé.
+- **Résumé link:** `/resume` records a `resume_redirect` event in Google Analytics (production builds only), then redirects to the résumé PDF. Replace `assets/resume/KavishHukmani_resume.pdf` to update the résumé.
 - **Tags page:** tags are counted and sorted by how many visible posts use them. Each tag has an anchor, for example `/tags/#python`.
 - **Themes:** light and dark palettes, chosen without a flash of the wrong theme on load.
-- **Performance:** CSS is inlined, the Geist and Geist Mono fonts are self-hosted in `assets/fonts/`, and pages load no third-party scripts apart from Google Analytics, plus MathJax or Bokeh on the posts that use them.
+- **Performance:** CSS is inlined, the Geist and Geist Mono fonts are self-hosted in `assets/fonts/`, and pages load no third-party scripts apart from Google Analytics, plus MathJax or Bokeh on the posts that use them and embeds written into a post (Flourish charts, GitHub gists).
 
 ## Update the profile photo
 
