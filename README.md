@@ -182,7 +182,7 @@ These `_config.yml` settings control the site:
 | `permalink` | `/:title/`; do not change it, or every URL changes. |
 | `dark-theme` | `auto` follows the visitor's system setting; `true` or `false` forces dark or light. See [Themes](#built-in-features). |
 | `analytics-google` | Google Analytics measurement ID. Remove it to turn analytics off. |
-| `resume`, `resume-url`, `resume-external` | The Résumé links in the navigation and About page, and the target of `/resume`. With `resume: false` the links are hidden and `/resume` redirects home. To stop publishing the PDF as well, keep `assets/resume` in `exclude`; remove it from `exclude` when turning the résumé back on. |
+| `resume`, `resume-url`, `resume-external` | The Résumé links in the navigation and About page, and the target of `/resume`. With `resume: false` the links are hidden and `/resume` redirects home. To stop publishing the PDF as well, add `assets/resume` to `exclude`; remove it from `exclude` when turning the résumé back on. |
 | `github`, `linkedin`, `email` | Contact links on the home and About pages. |
 | `blog`, `projects`, `about` | Show or hide each page in the navigation. |
 | `show-tags` | Show tags under post titles. |

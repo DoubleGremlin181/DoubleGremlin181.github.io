@@ -18,9 +18,9 @@ dark-theme: auto
 # If you want to include your resume, set to true
 # and specify source (external or local).
 # While false, the Résumé links are hidden and /resume redirects home.
-# To also stop publishing the local PDF, keep "assets/resume" in exclude below;
+# To also stop publishing the local PDF, add "assets/resume" to exclude below;
 # remove it from exclude when turning the resume back on.
-resume: false
+resume: true
 resume-external: false
 resume-url: assets/resume/KavishHukmani_resume.pdf
 
@@ -95,5 +95,4 @@ exclude:
     "docker-compose.yml",
     "Dockerfile",
     "LICENSE.md",
-    "assets/resume", # hidden while resume is false
   ]
